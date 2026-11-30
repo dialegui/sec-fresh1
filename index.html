@@ -8,10 +8,15 @@
 <meta name="theme-color" content="#A8005C">
 <meta property="og:title" content="SEC-FRESH – Déshydrateur 5 plateaux à 22 000 FCFA (au lieu de 35 000) – Livraison gratuite">
 <meta property="og:description" content="Séchez vos fruits, légumes et herbes à la maison. Commandez maintenant, payez à la livraison.">
-<meta property="og:image" content="images/hero.jpg">
+<meta property="og:image" content="https://sec-fresh1.vercel.app/hero.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:url" content="https://sec-fresh1.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sec-fresh1.vercel.app/">
 <meta property="og:type" content="product">
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="preload" as="image" href="images/hero.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preload" as="image" href="hero.jpg">
 <style>
   :root{
     --bg:#FAF8F4; --surface:#FFFFFF; --ink:#18201B; --muted:#5E6A62; --line:#E8E3DA;
@@ -189,9 +194,12 @@
   .qty button:hover{background:var(--green-soft)}
   .qty input{width:56px;border:0;background:transparent;text-align:center;font-weight:700;font-size:18px;padding:0;box-shadow:none!important}
   .cod{display:flex;gap:14px;align-items:flex-start;background:var(--green-soft);border:1.5px solid var(--green);border-radius:var(--radius-sm);padding:16px;margin:6px 0 20px}
-  .cod-ico{width:40px;height:40px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;flex:none}
+  .cod-ico{width:46px;height:46px;border-radius:13px;background:var(--green);color:#fff;display:grid;place-items:center;flex:none;--icon-bg:var(--green)}
+  .cod-ico .cash{width:28px;height:28px}
+  .chip .cash{width:19px;height:19px}
   .cod strong{display:block;font-size:15.5px}
   .cod span{font-size:14px;color:var(--muted)}
+  .cod .cod-ico{color:#fff;font-size:inherit}
   .summary-prod{display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:16px}
   .summary-prod img{width:76px;height:76px;border-radius:14px;object-fit:cover;background:#eee}
   .summary-prod h3{font-size:16px;letter-spacing:-.01em;line-height:1.3}
@@ -313,7 +321,7 @@
 
 <header class="top" id="top">
   <div class="wrap">
-    <a href="#" class="brand" aria-label="SEC-FRESH"><img src="images/logo-horizontal.png" alt="SEC-FRESH" width="216" height="60"></a>
+    <a href="#" class="brand" aria-label="SEC-FRESH"><img src="logo-horizontal.png" alt="SEC-FRESH" width="216" height="60"></a>
     <div class="top-actions">
       <a class="btn btn-wa btn-sm" href="#commander"><svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>Commander</a>
     </div>
@@ -325,7 +333,7 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div class="hero-media">
-        <img src="images/hero.jpg" alt="Déshydrateur alimentaire blanc à 5 plateaux transparents remplis de fraises, pommes et tomates cerises" width="1024" height="1024" fetchpriority="high">
+        <img src="hero.jpg" alt="Déshydrateur alimentaire blanc à 5 plateaux transparents remplis de fraises, pommes et tomates cerises" width="1024" height="1024" fetchpriority="high">
         <span class="hero-badge"><span class="dot"></span>Paiement à la livraison</span>
         <span class="hero-off" role="img" aria-label="Promotion moins 37 pour cent"><span><small>PROMO</small><span class="js-off">-37%</span></span></span>
       </div>
@@ -353,7 +361,7 @@
         </div>
 
         <div class="chips">
-          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Paiement à la livraison</span>
+          <span class="chip"><svg class="cash" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="17" height="11" rx="2" fill="currentColor" opacity=".38"/><rect x="2" y="8" width="18" height="12" rx="2" fill="currentColor"/><circle cx="11" cy="14" r="2.9" fill="var(--icon-bg,#fff)"/><circle cx="5.4" cy="14" r="1.1" fill="var(--icon-bg,#fff)"/><circle cx="16.6" cy="14" r="1.1" fill="var(--icon-bg,#fff)"/></svg>Paiement à la livraison</span>
           <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg>Livraison gratuite</span>
           <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.2 7.5l2.6 1.5M17.2 15l2.6 1.5M4.2 16.5l2.6-1.5M17.2 9l2.6-1.5"/><circle cx="12" cy="12" r="3.5"/></svg>35 – 70 °C réglable</span>
         </div>
@@ -413,14 +421,14 @@
         <p>Touchez une photo pour l’agrandir.</p>
       </div>
       <div class="gallery" id="gallery">
-        <button class="wide big" data-index="0"><img src="images/reel-cuisine.jpg" alt="Déshydrateur en cuisine avec bananes, fraises, kiwis, pommes et oranges sur 5 plateaux" loading="lazy"><figcaption>En situation</figcaption></button>
-        <button data-index="1"><img src="images/plateaux-demontes.jpg" alt="Plateaux transparents démontés à côté de la base" loading="lazy"><figcaption>Plateaux amovibles</figcaption></button>
-        <button data-index="2"><img src="images/thermostat.jpg" alt="Thermostat rotatif de 35 à 70 °C et interrupteur lumineux" loading="lazy" style="object-fit:contain;background:#fff"><figcaption>Thermostat 35–70 °C</figcaption></button>
-        <button data-index="3"><img src="images/dimensions.jpg" alt="Dimensions indicatives du déshydrateur" loading="lazy"><figcaption>Dimensions</figcaption></button>
-        <button data-index="4"><img src="images/fruits-secs.jpg" alt="Fruits séchés maison : bananes, oranges, pommes, fraises, mangues" loading="lazy"><figcaption>Résultat</figcaption></button>
-        <button data-index="5"><img src="images/emballage.jpg" alt="Déshydrateur avec son emballage et des fruits séchés" loading="lazy"><figcaption>Avec emballage</figcaption></button>
-        <button class="wide" data-index="6"><img src="images/infographie.jpg" alt="Infographie : circulation de l’air, plateaux, thermostat et aliments compatibles" loading="lazy"><figcaption>En détail</figcaption></button>
-        <button data-index="7"><img src="images/hero.jpg" alt="Déshydrateur rempli de fruits et légumes" loading="lazy"><figcaption>Vue de face</figcaption></button>
+        <button class="wide big" data-index="0"><img src="reel-cuisine.jpg" alt="Déshydrateur en cuisine avec bananes, fraises, kiwis, pommes et oranges sur 5 plateaux" loading="lazy"><figcaption>En situation</figcaption></button>
+        <button data-index="1"><img src="plateaux-demontes.jpg" alt="Plateaux transparents démontés à côté de la base" loading="lazy"><figcaption>Plateaux amovibles</figcaption></button>
+        <button data-index="2"><img src="thermostat.jpg" alt="Thermostat rotatif de 35 à 70 °C et interrupteur lumineux" loading="lazy" style="object-fit:contain;background:#fff"><figcaption>Thermostat 35–70 °C</figcaption></button>
+        <button data-index="3"><img src="dimensions.jpg" alt="Dimensions indicatives du déshydrateur" loading="lazy"><figcaption>Dimensions</figcaption></button>
+        <button data-index="4"><img src="fruits-secs.jpg" alt="Fruits séchés maison : bananes, oranges, pommes, fraises, mangues" loading="lazy"><figcaption>Résultat</figcaption></button>
+        <button data-index="5"><img src="emballage.jpg" alt="Déshydrateur avec son emballage et des fruits séchés" loading="lazy"><figcaption>Avec emballage</figcaption></button>
+        <button class="wide" data-index="6"><img src="infographie.jpg" alt="Infographie : circulation de l’air, plateaux, thermostat et aliments compatibles" loading="lazy"><figcaption>En détail</figcaption></button>
+        <button data-index="7"><img src="hero.jpg" alt="Déshydrateur rempli de fruits et légumes" loading="lazy"><figcaption>Vue de face</figcaption></button>
       </div>
     </div>
   </section>
@@ -434,7 +442,7 @@
         <p>L’air chaud circule à travers les plateaux ajourés et retire progressivement l’humidité des aliments.</p>
       </div>
       <div class="how-grid">
-        <div class="how-media"><img src="images/plateaux-demontes.jpg" alt="Plateaux du déshydrateur" loading="lazy"></div>
+        <div class="how-media"><img src="plateaux-demontes.jpg" alt="Plateaux du déshydrateur" loading="lazy"></div>
         <div>
           <div class="steps">
             <div class="step"><span class="step-num">1</span><div><h3>Préparez</h3><p>Lavez vos fruits ou légumes, puis coupez-les en tranches fines et régulières.</p></div></div>
@@ -510,7 +518,7 @@
           </div>
 
           <div class="cod" role="note">
-            <span class="cod-ico"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 10v4M18 10v4"/></svg></span>
+            <span class="cod-ico"><svg class="cash" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="17" height="11" rx="2" fill="currentColor" opacity=".38"/><rect x="2" y="8" width="18" height="12" rx="2" fill="currentColor"/><circle cx="11" cy="14" r="2.9" fill="var(--icon-bg,#fff)"/><circle cx="5.4" cy="14" r="1.1" fill="var(--icon-bg,#fff)"/><circle cx="16.6" cy="14" r="1.1" fill="var(--icon-bg,#fff)"/></svg></span>
             <div><strong>Paiement à la livraison</strong><span>Vous payez uniquement à la réception de votre colis. Aucun paiement en ligne.</span></div>
           </div>
 
@@ -527,7 +535,7 @@
         <aside class="order-aside">
           <div class="card">
             <div class="summary-prod">
-              <img src="images/hero.jpg" alt="" loading="lazy">
+              <img src="hero.jpg" alt="" loading="lazy">
               <div><h3 data-cfg="produit">Déshydrateur alimentaire 5 plateaux</h3><p>SEC-FRESH · 5 plateaux</p></div>
             </div>
             <div class="line promo"><span>Prix promo</span><span><span class="old js-price-old2"></span><span class="js-price">— FCFA</span></span></div>
@@ -564,7 +572,7 @@
 
 <footer>
   <div class="wrap">
-    <img class="logo-foot" src="images/logo.png" alt="SEC-FRESH" width="72" height="64">
+    <img class="logo-foot" src="logo.png" alt="SEC-FRESH" width="72" height="64">
     <span id="footTel">Téléphone / WhatsApp : <a class="js-tel" href="#" data-cfg="telephoneAffiche">+221 XX XXX XX XX</a></span>
     <span id="footAddr" data-cfg="adresseBoutique"></span>
     <span>© <span id="year"></span> · Livraison gratuite · Paiement à la livraison.</span>
@@ -865,5 +873,6 @@ const CONFIG = {
   lb.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); sx = null; });
 })();
 </script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a62b6a399f0651c5',t:'MTc5NjA1ODA5NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a62b6a399f0651c5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
